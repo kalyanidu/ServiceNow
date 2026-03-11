@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="0493d6ec8313321097705ec6feaad36f" label="Weather Data" max_length="40" name="u_weather_data" type="collection">
+        <element label="Condition" max_length="40" name="u_condition" type="string"/>
+        <element label="Temperature" max_length="38" name="u_temperature" type="decimal"/>
+        <element label="Humidity" max_length="40" name="u_humidity" type="integer"/>
+        <element label="Wind Speed" max_length="38" name="u_wind_speed" type="decimal"/>
+        <element label="City" max_length="40" name="u_city" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="u_number" type="string"/>
+    </element>
+</database>

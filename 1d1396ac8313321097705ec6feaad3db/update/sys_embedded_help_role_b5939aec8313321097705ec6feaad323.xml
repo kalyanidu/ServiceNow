@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="kalyani" name="kalyani">f1939aec8313321097705ec6feaad31f</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-23 06:27:00</sys_created_on>
+        <sys_id>b5939aec8313321097705ec6feaad323</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>f1939aec8313321097705ec6feaad31f</sys_name>
+        <sys_package display_value="Weather App" source="1d1396ac8313321097705ec6feaad3db">1d1396ac8313321097705ec6feaad3db</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Weather App">1d1396ac8313321097705ec6feaad3db</sys_scope>
+        <sys_update_name>sys_embedded_help_role_b5939aec8313321097705ec6feaad323</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-23 06:27:00</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
